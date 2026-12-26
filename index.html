@@ -11,19 +11,32 @@
       box-sizing: border-box;
     }
     body {
-      background: #fff;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
     }
     img {
       width: 100%;
       height: auto;
       display: block;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    img:last-child {
+      margin-bottom: 0;
     }
   </style>
 </head>
 <body>
-  <img src="1-DJ_vJ.png" alt="Image 1">
-  <img src="2-J.png" alt="Image 2">
-  <img src="3-DJ_vH.png" alt="Image 3">
-  <img src="4-H.png" alt="Image 4">
+  <div class="container">
+    <img src="1-DJ_vJ.png" alt="Image 1">
+    <img src="2-J.png" alt="Image 2">
+    <img src="3-DJ_vH.png" alt="Image 3">
+    <img src="4-H.png" alt="Image 4">
+  </div>
 </body>
 </html>
